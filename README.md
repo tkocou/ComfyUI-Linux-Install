@@ -20,3 +20,4 @@ ComfyUI Github Repository: https://github.com/comfyanonymous/ComfyUI
 By using the **comfy-webui.sh** CLI script to start the ComfyUI AI, your copy of ComfyUI will be automatically
 updated to the latest version of ComfyUI.
 
+Check the Wiki for troubleshooting information.
