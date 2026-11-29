@@ -1,4 +1,4 @@
-# SDXL-linux-Install
+# ComfyUI-linux-Install
 A simple script to make installing ComfyUI node based AI in Linux easier.
 
 Step 1) download the **comfy-webui.sh** file to your home directory.
