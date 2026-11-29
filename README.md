@@ -20,5 +20,3 @@ ComfyUI Github Repository: https://github.com/comfyanonymous/ComfyUI
 By using the **comfy-webui.sh** CLI script to start the ComfyUI AI, your copy of ComfyUI will be automatically
 updated to the latest version of ComfyUI.
 
-Older non-SDXL models can still be used. Copy those models into the _ComfyUI/models/checkpoints_ directory.
-And the older VAEs as well, placing those into the _ComfyUI/models/vae_ directory.
