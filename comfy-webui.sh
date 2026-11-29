@@ -1,4 +1,7 @@
 #!/usr/bin/env bash
+##
+## This script assume that it is running on Debian Linux or a Debian based distro like 'Linux Mint' as an example
+##
 
 echo "This script is derived from a script written by ParisNeo"
 echo "It is used with the permission of ParisNeo (https://github.com/ParisNeo/lollms-webui)"
@@ -22,7 +25,7 @@ GPU_TO_RUN_ON="0"
 ## --reserve-vram=<MB>: Specifies the amount of VRAM to reserve (e.g., --reserve-vram=2 for 2GB). ￼
 ## --lowvram / --novram: Enables low or ultra-low VRAM modes for systems with limited memory. ￼
 ## --disable-pinned-memory: Disables pinned memory allocation, which can resolve recurring CUDA errors. ￼
-## --listen <IP> and --port <N>: Configures network access, allowing external connections (e.g., --listen 0.0.0.0). ￼
+## --listen <IP> and --port <N>: Configures network access, allowing external connections (examples: '--listen 0.0.0.0' or '--listen --port 8188' ). ￼
 ## --cpu: Forces the application to run entirely on the CPU.
 ## --enable-cors: Enables CORS headers for API access. 
 #
@@ -65,7 +68,7 @@ if ping -q -c 1 google.com >/dev/null 2>&1; then
     echo Pulling latest version...
     git pull
 
-    # Install Python 3.10 and pip : Update python = 3.11
+    # Install specified Python version
     echo -n "Checking for "$PYTHON"..."
     if command -v $PYTHON > /dev/null 2>&1; then
       echo "is installed"
